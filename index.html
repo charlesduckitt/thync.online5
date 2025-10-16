@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thync - Strategic Digital Engineering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600&family=Lexend:wght@200&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Lexend", sans-serif;
+        font-weight: 200;
+        background-color: #f4f7f9;
+      }
+      .font-lexend {
+        font-family: "Lexend", sans-serif;
+        font-weight: 200;
+      }
+      .font-comfortaa {
+        font-family: "Comfortaa", sans-serif;
+        font-weight: 600;
+      }
+      .neumorphic-shadow {
+        box-shadow: 8px 8px 16px #d1d1d1, -8px -8px 16px #ffffff;
+      }
+      .neumorphic-shadow-inset {
+        box-shadow: inset 5px 5px 10px #d1d1d1, inset -5px -5px 10px #ffffff;
+      }
+      .glass-card-frame {
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .glass-card-content {
+        background-color: rgba(255, 255, 255, 0.9);
+      }
+      .text-content {
+        font-size: 14px;
+        line-height: 1.6;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://aistudiocdn.com/react@^19.2.0/",
+          "react": "https://aistudiocdn.com/react@^19.2.0",
+          "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.4",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+          "@formspree/react": "https://aistudiocdn.com/@formspree/react@^3.0.0"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
